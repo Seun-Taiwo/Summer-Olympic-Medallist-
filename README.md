@@ -1,6 +1,6 @@
 # SUMMER OLYMPIC MEDALLISTS (1896–2008)
 
-<img width="1024" height="683" alt="Olympics 2" src="https://github.com/user-attachments/assets/c786baa3-bac5-438d-840d-a445a9acd05b" />
+<img width="1920" height="1080" alt="Olympics 5" src="https://github.com/user-attachments/assets/d2d32522-15a9-498b-a7c5-a44e5e4e02bf" />
 
 ## Project Overview
 This project analyses historical Summer Olympic medal records from 1896 to 2008 using Microsoft Excel 2021. The dataset contains over 28,000 athlete medal records, including information about Olympic editions, sports, disciplines, athletes, National Olympic Committees (NOCs), gender, events and medal categories.
@@ -97,3 +97,5 @@ This project demonstrates how Microsoft Excel can be used to analyse historical 
 **Dataset Size:** Over 28,000 athlete medal records  
 **Primary Tool:** Microsoft Excel 2021  
 **Analysis Methods:** Data Cleaning, Excel Formulas, PivotTables, PivotCharts and Correlation Analysis
+
+I am open to collaborate on data analysis, statistical analysis and visualization related projects. You can reach me on [oluwaseunoni66@gmail.com]
