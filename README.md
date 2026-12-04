@@ -1,5 +1,7 @@
 # SUMMER OLYMPIC MEDALLISTS (1896–2008)
 
+<img width="1024" height="683" alt="Olympics 2" src="https://github.com/user-attachments/assets/c786baa3-bac5-438d-840d-a445a9acd05b" />
+
 ## Project Overview
 This project analyses historical Summer Olympic medal records from 1896 to 2008 using Microsoft Excel 2021. The dataset contains over 28,000 athlete medal records, including information about Olympic editions, sports, disciplines, athletes, National Olympic Committees (NOCs), gender, events and medal categories.
 
